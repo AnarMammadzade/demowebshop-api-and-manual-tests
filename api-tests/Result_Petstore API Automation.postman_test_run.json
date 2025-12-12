@@ -1,0 +1,127 @@
+{
+	"id": "70092322-784b-4564-b257-7ccca0516672",
+	"name": "Petstore API Automation",
+	"timestamp": "2025-12-12T11:40:25.581Z",
+	"collection_id": "50769859-185bd699-00b4-4222-ac3c-9240b7eabdd2",
+	"folder_id": 0,
+	"environment_id": "0",
+	"totalPass": 5,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-12-12T11:40:24.351Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "fa262b2d-cb9a-4966-ad6f-dfa88e1f84b8",
+			"name": "Create Pet",
+			"url": "https://petstore.swagger.io/v2/pet",
+			"time": 183,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"petId is present": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"petId is present": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				183
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"petId is present": true
+				}
+			]
+		},
+		{
+			"id": "f00fd434-42fe-4a9b-833c-c8bc0bad3d74",
+			"name": "Pet by ID",
+			"url": "https://petstore.swagger.io/v2/pet/1",
+			"time": 192,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true,
+				"Returned petId matches": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 1,
+					"fail": 0
+				},
+				"Returned petId matches": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				192
+			],
+			"allTests": [
+				{
+					"Status code is 200": true,
+					"Returned petId matches": true
+				}
+			]
+		},
+		{
+			"id": "840ef72e-7e45-4986-b078-26217ba158f4",
+			"name": "Non-existing petId",
+			"url": "https://petstore.swagger.io/v2/pet/999999999999",
+			"time": 187,
+			"responseCode": {
+				"code": 404,
+				"name": "Not Found"
+			},
+			"tests": {
+				"Status code is 404": true
+			},
+			"testPassFailCounts": {
+				"Status code is 404": {
+					"pass": 1,
+					"fail": 0
+				}
+			},
+			"times": [
+				187
+			],
+			"allTests": [
+				{
+					"Status code is 404": true
+				}
+			]
+		}
+	],
+	"count": 1,
+	"totalTime": 562,
+	"collection": {
+		"requests": [
+			{
+				"id": "fa262b2d-cb9a-4966-ad6f-dfa88e1f84b8",
+				"method": "POST"
+			},
+			{
+				"id": "f00fd434-42fe-4a9b-833c-c8bc0bad3d74",
+				"method": "GET"
+			},
+			{
+				"id": "840ef72e-7e45-4986-b078-26217ba158f4",
+				"method": "GET"
+			}
+		]
+	}
+}
